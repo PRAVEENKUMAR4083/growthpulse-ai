@@ -1,0 +1,78 @@
+{
+  "trained_at": "2026-12-13T15:10:29.017272+00:00",
+  "dataset": {
+    "path": "backend/data/marketing_leads_dataset.csv",
+    "rows": 2500,
+    "train_rows": 2000,
+    "test_rows": 500,
+    "features_count": 12,
+    "conversion_rate_pct": 56.08,
+    "avg_deal_value_usd": 20310.19
+  },
+  "lead_classifier": {
+    "algorithm": "GradientBoostingClassifier (Scikit-Learn)",
+    "accuracy": 0.908,
+    "precision": 0.9179,
+    "recall": 0.9179,
+    "f1_score": 0.9179,
+    "roc_auc": 0.975,
+    "cv_5fold_roc_auc_mean": 0.9739,
+    "cv_5fold_roc_auc_std": 0.0028,
+    "feature_importances_pct": [
+      {
+        "feature": "email_clicks",
+        "importance": 26.35
+      },
+      {
+        "feature": "website_visits",
+        "importance": 16.48
+      },
+      {
+        "feature": "pricing_page_views",
+        "importance": 13.79
+      },
+      {
+        "feature": "days_since_last_touch",
+        "importance": 11.64
+      },
+      {
+        "feature": "budget_fit_score",
+        "importance": 11.27
+      },
+      {
+        "feature": "demo_requested",
+        "importance": 9.72
+      },
+      {
+        "feature": "social_engagement_score",
+        "importance": 5.33
+      },
+      {
+        "feature": "email_opens",
+        "importance": 2.15
+      },
+      {
+        "feature": "lead_source",
+        "importance": 1.09
+      },
+      {
+        "feature": "decision_maker_role",
+        "importance": 1.02
+      },
+      {
+        "feature": "industry",
+        "importance": 0.88
+      },
+      {
+        "feature": "company_size",
+        "importance": 0.28
+      }
+    ]
+  },
+  "deal_value_regressor": {
+    "algorithm": "RandomForestRegressor (Scikit-Learn)",
+    "r2_score": 0.9649,
+    "mae": 1391.23,
+    "rmse": 1738.88
+  }
+}
